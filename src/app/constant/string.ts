@@ -1,0 +1,1 @@
+export const map_kay ="AIzaSyBnBjktY4YJGgLZnx5CSieYpSbcyL_u42I";
